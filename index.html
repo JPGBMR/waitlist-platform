@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waitlist Platform PoC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>Waitlist Platform</h1>
+      <label>Name <input id="name" type="text"></label>
+      <label>Email <input id="email" type="email"></label>
+      <label>Source
+        <select id="source">
+          <option>organic</option>
+          <option>referral</option>
+          <option>ad</option>
+        </select>
+      </label>
+      <label>Status
+        <select id="statusSel">
+          <option>new</option>
+          <option>invited</option>
+          <option>joined</option>
+        </select>
+      </label>
+      <div class="btns">
+        <button id="add" type="button">Add</button>
+        <button id="seed" type="button">Seed Sample</button>
+      </div>
+      <div class="btns">
+        <button id="export" type="button">Export JSON</button>
+        <button id="clear" type="button">Clear</button>
+      </div>
+      <p id="status" class="status neutral">Ready.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Filters</h2>
+      <div class="filters">
+        <input id="search" type="text" placeholder="search name/email">
+        <select id="filterStatus"><option value="">all status</option><option>new</option><option>invited</option><option>joined</option></select>
+        <select id="filterSource"><option value="">all source</option><option>organic</option><option>referral</option><option>ad</option></select>
+      </div>
+      <ul id="list"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
